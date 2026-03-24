@@ -1,6 +1,7 @@
-package com.example.gerenciamento_livros.gerenciamento_produtos.models;
+package com.example.gerenciamento_livros.models;
 
 import jakarta.persistence.*;
+
 import java.math.BigDecimal;
 
 @Entity

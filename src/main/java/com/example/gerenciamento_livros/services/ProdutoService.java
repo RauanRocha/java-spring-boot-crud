@@ -1,9 +1,10 @@
-package com.example.gerenciamento_livros.gerenciamento_produtos.services;
+package com.example.gerenciamento_livros.services;
 
-import com.example.gerenciamento_livros.gerenciamento_produtos.models.ProdutoModel;
-import com.example.gerenciamento_livros.gerenciamento_produtos.repositories.ProdutoRepository;
+import com.example.gerenciamento_livros.models.ProdutoModel;
+import com.example.gerenciamento_livros.repositories.ProdutoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
 import java.util.List;
 import java.util.Optional;
 

@@ -1,11 +1,12 @@
-package com.example.gerenciamento_livros.gerenciamento_produtos.controllers;
+package com.example.gerenciamento_livros.controllers;
 
-import com.example.gerenciamento_livros.gerenciamento_produtos.models.ProdutoModel;
-import com.example.gerenciamento_livros.gerenciamento_produtos.services.ProdutoService;
+import com.example.gerenciamento_livros.models.ProdutoModel;
+import com.example.gerenciamento_livros.services.ProdutoService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
 import java.util.List;
 import java.util.Optional;
 

@@ -1,7 +1,7 @@
-package com.example.gerenciamento_livros.gerenciamento_livros.services;
+package com.example.gerenciamento_livros.services;
 
-import com.example.gerenciamento_livros.gerenciamento_livros.models.LivroModel;
-import com.example.gerenciamento_livros.gerenciamento_livros.repositories.LivroRepository;
+import com.example.gerenciamento_livros.models.LivroModel;
+import com.example.gerenciamento_livros.repositories.LivroRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

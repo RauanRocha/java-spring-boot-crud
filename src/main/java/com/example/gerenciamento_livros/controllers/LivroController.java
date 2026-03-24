@@ -1,7 +1,7 @@
-package com.example.gerenciamento_livros.gerenciamento_livros.controllers;
+package com.example.gerenciamento_livros.controllers;
 
-import com.example.gerenciamento_livros.gerenciamento_livros.models.LivroModel;
-import com.example.gerenciamento_livros.gerenciamento_livros.services.LivroService;
+import com.example.gerenciamento_livros.models.LivroModel;
+import com.example.gerenciamento_livros.services.LivroService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
