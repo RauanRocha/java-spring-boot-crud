@@ -1,7 +1,7 @@
-package com.example.gerenciamento_livros.controllers;
+package com.example.exercicios.crud.controllers;
 
-import com.example.gerenciamento_livros.models.ProdutoModel;
-import com.example.gerenciamento_livros.services.ProdutoService;
+import com.example.exercicios.crud.models.ProdutoModel;
+import com.example.exercicios.crud.services.ProdutoService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

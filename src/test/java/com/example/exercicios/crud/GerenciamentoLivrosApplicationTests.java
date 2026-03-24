@@ -1,4 +1,4 @@
-package com.example.gerenciamento_livros;
+package com.example.exercicios.crud;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

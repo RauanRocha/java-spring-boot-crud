@@ -1,4 +1,4 @@
-package com.example.gerenciamento_livros.models;
+package com.example.exercicios.crud.models;
 
 import jakarta.persistence .*;
 

@@ -1,7 +1,7 @@
-package com.example.gerenciamento_livros.services;
+package com.example.exercicios.crud.services;
 
-import com.example.gerenciamento_livros.models.ProdutoModel;
-import com.example.gerenciamento_livros.repositories.ProdutoRepository;
+import com.example.exercicios.crud.models.ProdutoModel;
+import com.example.exercicios.crud.repositories.ProdutoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
