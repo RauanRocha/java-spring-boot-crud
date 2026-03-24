@@ -1,4 +1,4 @@
-package com.example.gerenciamento_livros.models;
+package com.example.gerenciamento_livros.gerenciamento_livros.models;
 
 import jakarta.persistence.*;
 
