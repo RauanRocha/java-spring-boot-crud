@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>gerenciamento_livros</artifactId>
+	<artifactId>java-spring-boot-crud</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
